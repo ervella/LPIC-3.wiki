@@ -39,7 +39,7 @@
 *** https://www.sumologic.com/blog/application-containers-vs-system-containers-understanding-difference/
 
 === Compreender e analisar kernel namespaces ===
-[[File:namespaces_kernel5.6.jpg|300px|thumb|]]
+* [https://github.com/jcorreajr/LPIC-3/blob/main/LPI305/300px-Namespaces_kernel5.6.jpg?raw=true]
 É um recurso do kernel do Linux que permite isolar um processo, ou isolar um conjuntos de recursos para um processo ou conjunto de processos.
 * O processo somente pode utilizar um conjunto especificado de recursos. cada processo está associado a um namespace e só pode ver ou usar os recursos associados a esse namespace e os namespaces descendentes quando aplicável. Desta forma, cada processo (ou grupo de processos) pode ter uma visão única dos recursos.
 * Existem 8 tipos diferentes de namespaces no kernel 5.6
@@ -405,7 +405,7 @@ Obs: Deve ser criado o sistema de arquivos para que o runc execute o container
 O runC é um runtime para execução de containers, é ele que entra em contato com as funções do sistema operacional do host responsáveis por colocar em prática a containerização, como por exemplo, os namespaces, seccomp, cababilities, apparmor, etc. Isso cria uma flexibilidade na execução de containers e a independência em relação a ferramentas como o docker por exemplo.
 
 === Compreender os princípios do CRI-O e containerd [https://blog.lsantos.dev/entendendo-runtimes-de-containers/]===
-[[File:container_crio.png|200px|thumb]]
+[https://github.com/jcorreajr/LPIC-3/blob/main/LPI305/Container_crio.png?raw=true]
 * ''CRI-O''[https://cri-o.io/]: o CRI-O foi criado especificamente para permitir que o Kubernetes execute containers sem muito código ou ferramentas externas. Hoje, ele suporta runc e Kata
 Formado por alguns componentes:
 ** containers/storage: Layes de armazenamento e filesystems
@@ -802,7 +802,7 @@ Docker é uma plataforma para desenvolvedores e sysadmins [https://docs.docker.c
 * Você pode fazer um deploy de um container no desktop, servidor físico, maquina virtual, no data-center, assim como nas nuvens privadas ou públicas.
 * Docker não precisa de um hypervisor para funcionar.
 
-* Partes principais do Docker:[[File:partes_docker.jpg|200px|thumb|right]]
+* Partes principais do Docker:[https://github.com/jcorreajr/LPIC-3/blob/main/LPI305/200px-Partes_docker.jpg?raw=true]
 ** docker daemon: (dockerd) Daemons que escuta por chamadas API e usado para gereciar os contêineres docker no host onde ele roda
 ** docker CLI: (docker) Envia comandos para se comunicar com o docker daemon
 ** docker image index (registry): um repositório (público ou privado) para as imagens do docker
@@ -1238,7 +1238,7 @@ $ docker stack rm nome_da_stack
 === Compreender os conceitos chaves de Kubernetes e Helm ===
 
 ==== Kubernetes ====
-Principais componentes[https://www.redhat.com/pt-br/topics/containers/what-is-container-orchestration]: [[File:kubernetes_arquitetura.png|250px|thumb]]
+Principais componentes[https://www.redhat.com/pt-br/topics/containers/what-is-container-orchestration]: [https://github.com/jcorreajr/LPIC-3/blob/main/LPI305/250px-Kubernetes_arquitetura.png?raw=true]
 * ''Cluster'': plano de controle e pelo menos uma máquina de computação ou nós.
 * ''Plano de controle(Control plane)'': conjunto de processos que controlam os nós do Kubernetes. É nele que todas as atribuições de tarefas se originam.O plano de controle está sempre se comunicando com as máquinas de computação. Quando você configura a execução do cluster, o plano de controle faz com que isso aconteça de acordo com o planejado.
 * ''Kubelet'': um serviço executado nos nós que lê os manifestos do container e assegura que os containers definidos sejam iniciados e executados.
