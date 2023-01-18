@@ -262,8 +262,7 @@ A grande vantagem da utilização do Open vSwitch é a capacidade de gerenciamen
 Neste tópico serão apresentados os detalhes do funcionamento e a arquitetura do ''Project Xen''.
 * O hypervisor Xen, roda diretamente sob o hardware e é responsável pelo tratamento de CPU, memória e interrupções. Ele é o primeiro programa rodando após finalizar o bootloader. Sob o hypervisor, rodam as maquinas virtuais. Uma instância de máquina virtual é chamada de domain (dominio) ou guest. O domínio especial chamado domain-0 contem os drivers para todos os dispositivos no sistema. Domain-0 também tem uma pilha de controle para o gerenciamento, criação, destruição e configuração da maquina virtual guest.  
 
-* Imagem com detalhes da arquitetura Xen.
-<span class="plainlinks">[https://github.com/jcorreajr/LPIC-3/blob/main/LPI305/350px-Arquitetura_xen.png?raw=true]</span>
+* Imagem com detalhes da arquitetura Xen: https://github.com/jcorreajr/LPIC-3/blob/main/LPI305/350px-Arquitetura_xen.png?raw=true
 
 
 ''' Detalhes sobre os tipos de Maquinas Virtuais (Guests)'''
@@ -353,8 +352,7 @@ ip link set qlen 1000 dev vif-mydomU
 
 == Conhecimento de componentes ==
 === XAPI ===
-O projeto XAPI é um sub-projeto do Xen Project, que desenvolve o enterprise ready XAPI toolstack. O hypervisor usado com o toolstack XAPI consolida as cargas de trabalho do servidor, permite economia em energia, refrigeração e custos de gestão, contribuindo, assim, para a computação ambientalmente sustentável, uma maior capacidade de adaptação às constantes mudanças dos ambientes de TI, uma utilização otimizada do hardware existente, e um melhorado nível de confiabilidade de TI.
-[[File:Arquitetura_xapi.png|200px|thumb|right]]
+O projeto XAPI é um sub-projeto do Xen Project, que desenvolve o enterprise ready XAPI toolstack. O hypervisor usado com o toolstack XAPI consolida as cargas de trabalho do servidor, permite economia em energia, refrigeração e custos de gestão, contribuindo, assim, para a computação ambientalmente sustentável, uma maior capacidade de adaptação às constantes mudanças dos ambientes de TI, uma utilização otimizada do hardware existente, e um melhorado nível de confiabilidade de TI: [https://github.com/jcorreajr/LPIC-3/blob/main/LPI305/200px-Arquitetura_xapi.png?raw=true]
 * O Xen Project Management API (XAPI) é:
 ** O Xen Project Toolstack que expõe a interface XAPI.
 ** Uma interface para configurar e controlar remotamente guests virtualizados rodando em um host Xen habilitado. XAPI é o componente central do ''XenServer'' e ''XCP''.
@@ -467,7 +465,7 @@ noacpi: Desabilita a entrega de ACPI
 * tunctl
 <br />
 === Arquitetura do QEMU, KVM, rede e storage ===
-[[File:qemu_architecture.jpg|250px|thumb|right]]
+*[[File:qemu_architecture.jpg|250px|thumb|right]]
 KVM é um módulo de baixo nível para utilização de virtualização e o QEMU é a ferramenta a nível de usuário que cria e gerencia realmente as VMs, acessando o recurso de virtualização completa do servidor através do módulo ''/dev/kvm''. Os módulos de kernel kvm; kvm_amd|kvm_intel são carregados. O QEMU é anterior ao KVM, já existia antes dele e sofreu modificações primeiro em um Fork e posteriormente dentro do código oficial para suportar as funcionalidades extras do KVM.
 * O QEMU é um emulador completo, não apenas é capaz de virtualização completa (através do KVM) como também permite emulação de processadores, tudo isso por software, tornando a emulação algo bem mais lento que a virtualização completa.
 * Para criação de uma nova imagem de disco, é utilizado o binário: '''qemu-img'''. Para instalar/inicializar uma VM é utilizado o binário: '''qemu-system-x86_64'''
@@ -673,8 +671,7 @@ Na execução de rede, o qemu executa um script ao iniciar a VM, para criar um v
 === Compreender a arquitetura do libvirt ===
 
 * API de virtualização Libvirt: Libvirt é uma coleção de softwares que provê uma via conveniente para gerenciar maquinas virtuais e outras funcionalidades de virtualização, como gerenciamento de storage e interfaces de rede. Este software inclui biblioteca API, o daemon ''libvirtd'' e um utilitário de linha de comando chamado ''virsh''. 
-* O primeiro objetivo do libvirt é prover uma via única para gerenciar multiplos diferentes provedores ou hypervisors de virtualização. Por exemplo, o comando ''virsh list --all'' pode ser usado para listar maquinas virtuais em vários hypervisors suportados, como KVM, Xen, VmWare ESX, etc, não precisando utilizar a ferramenta específica do hypervisor correspondente.
-[[File:comp_libvirt.gif|300px|thumb|right|Comparação de arquitetura sem e com libvirt]]
+* O primeiro objetivo do libvirt é prover uma via única para gerenciar multiplos diferentes provedores ou hypervisors de virtualização. Por exemplo, o comando ''virsh list --all'' pode ser usado para listar maquinas virtuais em vários hypervisors suportados, como KVM, Xen, VmWare ESX, etc, não precisando utilizar a ferramenta específica do hypervisor correspondente. [https://github.com/jcorreajr/LPIC-3/blob/main/LPI305/300px-Comp_libvirt.gif?raw=true]
 * O libvirt provê:
 ** Gerenciamento remoto utilizando encriptação TLS e certifcados x509
 ** Gerenciamento remoto utilizando autenticação com Kerberos e SASL
