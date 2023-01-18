@@ -1,0 +1,18 @@
+Bem vindo ao site de Documentação LPI.
+* Por [https://www.linkedin.com/in/joao-correa-0021b5117/ João Batista Correa]
+
+<pre>
+Este é um esforço pessoal, baseado no esforço de muitas pessoas que produziram documentação técnica, artigos e posts para as ferramentas pesquisadas. Durante meus estudos para a LPI, achei que outras pessoas poderiam se beneficiar do material que eu estava traduzindo e compilando. 
+Espero que este material seja útil e um passo a mais, para aproximar a certificação LPI-3 dos falantes de língua portuguesa
+
+Por mais que a prova seja em inglês, estudar e entender os conceitos em português ajudam a diminuir o tempo necessário para aprendizagem, auxiliando no entendimento dos objetivos
+
+Bom estudo!
+
+Dúvidas ou correções, favor enviar um e-mail para jcorreajr@gmail.com
+João B. Correa
+</pre>
+
+* '''[[LPI305-03_2021 |LPI-3 305 v3: Enterprise Virtualization and Containerization - versão de 06/2021]]'''
+
+* '''[[LPI304-02_2015 |LPI-3 304: Virtualization & High Availability - versão de 02/2015]]'''
