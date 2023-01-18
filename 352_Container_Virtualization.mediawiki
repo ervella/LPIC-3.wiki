@@ -619,7 +619,7 @@ Exemplo:
 # /etc/lxc/lxc.conf
 </pre>
 
-* Basicamente as configurações do container ''lxc'' ficam no seu diretório (/var/lib/lxc/container/<container>/config). A configuração básica é criada no momento da criação do containers.
+* Basicamente as configurações do container ''lxc'' ficam no seu diretório (/var/lib/lxc/container/container/config). A configuração básica é criada no momento da criação do containers.
 * Mais detalhes sobre configurações e parametrização do container[https://linuxcontainers.org/lxc/manpages/man5/lxc.container.conf.5.html]:
 ** Uma série de configurações é possível, entre elas:
 <pre>
@@ -1307,7 +1307,7 @@ spec:
 ** ''Tiller Server'': O Helm gerencia aplicações kubernetes através do componente chamado Tiller Server, instalado no cluster kubernetes. Tiller interage com a API do kubernetes para fazer a instalação, upgrada e remoção dos recursos
 ** ''Helm Client'': É uma interface de linha de comando que interage com o Tiller Server para executar várias operações como instalação, upgrade, etc.
 
-<pre>
+<code>
 . Instalar mysql no cluster kubernetes
 # helm install bitnami/mysql --generate-name
 
@@ -1316,7 +1316,7 @@ spec:
 
 . Desinstalar
 # helm uninstall mysql-1612624192
-</pre>
+</code>
 
 === Conhecimento de OpenShift, Rancher e Mesosphere DC/OS ===
 * '''Openshift''': "O Red Hat® OpenShift® é uma plataforma de aplicações em container Kubernetes para empresas com operações automatizadas em todo o stack. Sua função é gerenciar implantações de nuvem híbrida, multicloud e edge. O Red Hat OpenShift é otimizado para aprimorar a produtividade do desenvolvedor e promover a inovação."[https://www.openshift.com/]. Facilita o processo de orquestração de containers em uma interface intuitiva e amigável.
