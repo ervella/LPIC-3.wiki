@@ -1,0 +1,12 @@
+* [[LPI304-02_2015 |LPI-3 304: Virtualization & High Availability - versão de 02/2015]]
+<pre>
+Buscamos disponibilizar neste Wiki, a documentação em português relativa a prova "LPIC-3 304: Virtualization & High Availability". O conteúdo esta organizado em objetivos e atualizado conforme a versão de 02/2015.
+
+Escolhemos manter os tópicos dos objetivos em inglês, o idioma da prova. Todo o material de estudo se encontra em português.
+</pre>
+
+* [[330_Virtualization|330-Virtualization]]
+
+* [[334_High_Availability_Cluster_management|334-High Availability Cluster management]]
+
+* [[335_High_Availability_Cluster_Storage|335-High Availability Cluster Storage]]
