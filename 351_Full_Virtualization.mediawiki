@@ -263,7 +263,7 @@ Neste tópico serão apresentados os detalhes do funcionamento e a arquitetura d
 * O hypervisor Xen, roda diretamente sob o hardware e é responsável pelo tratamento de CPU, memória e interrupções. Ele é o primeiro programa rodando após finalizar o bootloader. Sob o hypervisor, rodam as maquinas virtuais. Uma instância de máquina virtual é chamada de domain (dominio) ou guest. O domínio especial chamado domain-0 contem os drivers para todos os dispositivos no sistema. Domain-0 também tem uma pilha de controle para o gerenciamento, criação, destruição e configuração da maquina virtual guest.  
 
 * Imagem com detalhes da arquitetura Xen.
-[[File:Arquitetura_xen.png|350px|right]]
+<span class="plainlinks">[https://github.com/jcorreajr/LPIC-3/blob/main/LPI305/350px-Arquitetura_xen.png?raw=true]</span>
 
 
 ''' Detalhes sobre os tipos de Maquinas Virtuais (Guests)'''
