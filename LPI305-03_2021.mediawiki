@@ -1,0 +1,9 @@
+* Conteúdo para estudo da prova de certificação ''LPI-305 v3: Enterprise Virtualization and Containerization''' conforme objetivos definidos [https://wiki.lpi.org/wiki/LPIC-305_Objectives_V3.0 no site oficial lpi.org]
+
+Abaixo os objetivos divididos em 3 capítulos da prova:
+
+* [[351_Full_Virtualization|351: Full Virtualization]]
+
+* [[352_Container_Virtualization|352: Container Virtualization]]
+
+* [[353_VM_Deployment_and_Provisioning|353: VM Deployment and Provisioning]]
