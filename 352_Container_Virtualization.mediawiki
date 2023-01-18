@@ -336,18 +336,20 @@ $ docker run -it \
 </pre>
 ** ''Seccomp'': Através do atributo --security-opt
 ** ''Capabilities'': Por padrão o docker inicia um container com uma configuração restrita de capabilities
-** ''AppArmor''(MAC*): Usar a opção apparmor=<profile-name>
+** ''AppArmor''(MAC*): Usar a opção apparmor=profile-name
 ** ''SELinux''(MAC*)[https://www.mankier.com/8/container_selinux]: Pode-se utilizar o módulo 'container_selinux'
 
 Obs: * MAC (Mandatory Access Control)
 
 * '''LXC''':
 ** ''Namespace''[https://linuxcontainers.org/lxc/manpages/man5/lxc.container.conf.5.html]: LXC utiliza namespaces para rodar containers de forma não privilegiada. Por exemplo, um processo rodando com o UID e GID 0 dentro do container, aparecem com o UID e GID 10000 no host. Elas podem ser definidas pela chave ''lxc.idmap''. As chaves de configuração do namespace utilizam ponto (.). COnfigurações mais complexas utilizam subchaves. Exemplo:
+
 <pre>
 . lxc.container.conf
  lxc.net.0
  lxc.net.0.ipv6.address
 </pre>
+
 ** ''cgroups'': Utiliza o cgroup através do comando ''lxc-cgroup'' que associa cgroup ao container. Exemplo:
 <pre>
 . Definir os processadores 0 e 3 para uma vm
